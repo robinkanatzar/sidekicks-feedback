@@ -1,0 +1,50 @@
+[
+  {
+    "category": "Announcements",
+    "title": "How this board works",
+    "labels": [],
+    "body": "Hi, I'm Robin. I make the Accessibility Sidekicks.\n\nThis board is where you tell me what the Sidekicks should do next, and vote for what matters most to you. Anyone can take part, customer or not.\n\n- **Vote:** open an idea in [Ideas](https://github.com/robinkanatzar/sidekicks-feedback/discussions/categories/ideas) and press the upvote button (the arrow) next to its title.\n- **Suggest:** start a new discussion in Ideas. Search first, so votes stay together.\n- **Hear when it ships:** votes don't send notifications. Press **Subscribe** on an idea, or [join the newsletter](https://zerotoaccessible.com/newsletter/), where I announce what shipped.\n\nThe first question: **which coming-soon Sidekick should ship next?** Writing, macOS, Android, Compliance, Documents and Design each have their own idea below. Vote for the ones you'd use.\n\nVotes guide what I build. They don't decide it on their own: sometimes a smaller idea ships first because I can finish it sooner. When something ships, its idea gets a comment saying what changed.\n\nThis board is public, so please don't post your key, your email address or code you can't share. For anything about your account, email hello@robinkanatzar.com."
+  },
+  {
+    "category": "Ideas",
+    "title": "Android Sidekick: the full iOS-style audit for Android apps",
+    "labels": ["android", "planned"],
+    "body": "An Android audit that works like the iOS one: the whole app, one screen you show, or a flow you walk through.\n\n- Every screen and scroll position, in light and dark, at the largest font size and display size\n- What TalkBack reads at each stop, and what to say to Voice Access\n- Jetpack Compose semantics and View content descriptions, Switch Access, 48 dp touch targets, font scaling\n- A scored report with fix estimates\n\nVote if you'd use it, and comment with what you build in (Compose, Views, both) and what you'd want checked first."
+  },
+  {
+    "category": "Ideas",
+    "title": "macOS Sidekick: accessible Mac apps in SwiftUI and AppKit",
+    "labels": ["macos", "planned"],
+    "body": "The same audit and guidance for Mac apps: VoiceOver on the Mac, Full Keyboard Access and keyboard focus, Voice Control, menus and keyboard shortcuts, windows, toolbars and sidebars, Increase Contrast and Reduce Transparency, and the App Store Accessibility Nutrition Labels for the Mac.\n\nVote if you'd use it, and comment with the kind of Mac app you make."
+  },
+  {
+    "category": "Ideas",
+    "title": "Writing Sidekick: accessible posts and respectful wording about disability",
+    "labels": ["writing", "planned"],
+    "body": "Social media posts everyone can follow, and current, respectful English about disability: alt text for every image and GIF, readable hashtags, captions, which words to avoid and why, and a reworded version in your own voice.\n\nVote if you'd use it, and comment with where you post (X, Mastodon, Bluesky, LinkedIn, Instagram…)."
+  },
+  {
+    "category": "Ideas",
+    "title": "Compliance Sidekick: the European Accessibility Act, EN 301 549, ADA and Section 508",
+    "labels": ["compliance"],
+    "body": "Help with the rules: who has to conform, what each law asks for, accessibility statements and conformance reports.\n\nVote if you'd use it, and comment with which law or document you need help with."
+  },
+  {
+    "category": "Ideas",
+    "title": "Documents Sidekick: accessible PDFs, Word documents, slides and email templates",
+    "labels": ["documents"],
+    "body": "Tags, reading order, headings, alt text and tables for PDFs, Word documents, slides and email templates.\n\nVote if you'd use it, and comment with the kind of documents you make."
+  },
+  {
+    "category": "Ideas",
+    "title": "Design Sidekick: accessibility in Figma before any code",
+    "labels": ["design"],
+    "body": "Catch problems at the design stage: accessibility annotations, contrast, focus order, target sizes and states, in Figma.\n\nVote if you'd use it, and comment with how your team hands designs over to developers."
+  },
+  {
+    "category": "Ideas",
+    "title": "iOS Sidekick: one-screen and flow audits on your own iPhone",
+    "labels": ["ios", "in progress"],
+    "body": "Today the iOS Sidekick's one-screen and flow audits run in the Simulator. This would let it run them on a real iPhone connected to your Mac, for apps or features that need real hardware.\n\nVote if you'd use it, and comment with what the Simulator can't do for your app."
+  }
+]

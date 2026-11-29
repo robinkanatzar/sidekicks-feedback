@@ -1,0 +1,14 @@
+[
+  {"name": "ios", "color": "0969da", "description": "iOS Sidekick"},
+  {"name": "web", "color": "1a7f37", "description": "Web Sidekick"},
+  {"name": "android", "color": "3d8f3d", "description": "Android Sidekick (coming soon)"},
+  {"name": "macos", "color": "6e7781", "description": "macOS Sidekick (coming soon)"},
+  {"name": "writing", "color": "8250df", "description": "Writing Sidekick (coming soon)"},
+  {"name": "compliance", "color": "9a6700", "description": "Compliance Sidekick (coming soon)"},
+  {"name": "documents", "color": "bc4c00", "description": "Documents Sidekick (coming soon)"},
+  {"name": "design", "color": "bf3989", "description": "Design Sidekick (coming soon)"},
+  {"name": "planned", "color": "ddf4ff", "description": "On the roadmap"},
+  {"name": "in progress", "color": "fff8c5", "description": "Being worked on now"},
+  {"name": "shipped", "color": "dafbe1", "description": "Live"},
+  {"name": "not now", "color": "eaeef2", "description": "Not planned for now, with a reason"}
+]

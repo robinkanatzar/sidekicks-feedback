@@ -1,0 +1,37 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. This board is public: please don't include your Sidekick key, your email address or code you can't share.
+        Search the board first. If your idea is already there, vote for it instead, so the votes stay together.
+  - type: dropdown
+    id: sidekick
+    attributes:
+      label: Which Sidekick is this for?
+      options:
+        - iOS Sidekick
+        - Web Sidekick
+        - Writing Sidekick (coming soon)
+        - macOS Sidekick (coming soon)
+        - Android Sidekick (coming soon)
+        - Compliance Sidekick (coming soon)
+        - Documents Sidekick (coming soon)
+        - Design Sidekick (coming soon)
+        - A new Sidekick
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: The app, site or document you're working on, and what got in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: What you'd like the Sidekick to do, or what you'd ask Claude.
+    validations:
+      required: true
